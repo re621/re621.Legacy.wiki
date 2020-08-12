@@ -5,10 +5,7 @@ In order to start using aliases, you first need to define them. You can do so by
 ```alias_name -> tag1 tag2 tag3```  
 The `alias_name` is the value that is to be replaced by the tag group that follows the arrow `->`. For example, consider the following alias:  
 ```fchar -> fan_character```  
-This means that if you type the following into a tag editing form:  
-```character1 character2 fchar```  
-It will be transformed into:  
-```character1 character2 fan_character```
+This means that if you type `fchar` into a tag editing form, it will be transformed into `fan_character`
 
 Note that a definition can have multiple names, separated by spaced. For example, with the following alias:  
 ```fchar fanchar -> fan_character```  
@@ -18,7 +15,7 @@ If several definitions have the same alias name, only the very last one will be 
 
 ### Tag Grouping
 Of course, simply replacing one tag with another is not very useful. SmartAlias can add multiple tags at once as a part of the tag group. For example, with the following alias:  
-```blue_hail -> blue_hair blue_tail``  
+```blue_hail -> blue_hair blue_tail```  
 The term `blue_hail`, will be replaced with `blue_hair blue_tail`.
 
 Aliases can contain other aliases. Consider the following definitions:
