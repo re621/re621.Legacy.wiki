@@ -13,6 +13,15 @@ Both `fchar` and `fanchar` will be replaced with `fan_character`.
 
 If several definitions have the same alias name, only the very last one will be used.
 
+### Comments
+
+Any text that follows the hash symbol (`#`) is considered a comment and thus ignored. This can be used both inline with an alias, as well as on a separate line.
+
+```
+# this is a comment
+fchar -> fan_character # inline comment
+```
+
 ### Tag Grouping
 Of course, simply replacing one tag with another is not very useful. SmartAlias can add multiple tags at once as a part of the tag group. For example, with the following alias:  
 ```blue_hail -> blue_hair blue_tail```  
